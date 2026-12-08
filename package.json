@@ -1,0 +1,1 @@
+{"description":"Industrial Tools — PT. Kobexindo Equipment sales app (Stage 1)","engines":{"node":">=18"},"main":"server.js","name":"industrial-tools","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
